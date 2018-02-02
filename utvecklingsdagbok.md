@@ -1,3 +1,14 @@
+# 2018-02-02
+
+## Vad har jag gjort idag 
+* jag har lagt till allt som ska var på första sidan och fått de på deras rätt platser.
+
+## Vad har jag lärt/vad var svårt 
+* som föra veckan hade jag svårt att få sakerna på sina rätta platser med efter ett tag som kom jag på en lösning som var mycket effektiv och som löste mitt problem.
+
+## Vad ska jag göra nästa gång 
+* nästa gång ska jag bara få allt att se ut på det sätt jag vill sen är den första sida klar.  
+
 # 2018-01-26
 
 ## Vad har jag gjort idag 
