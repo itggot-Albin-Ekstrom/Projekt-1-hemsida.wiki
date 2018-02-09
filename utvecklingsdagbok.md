@@ -1,3 +1,16 @@
+# 2018-09-02
+
+## vad har jag gjort idag 
+* jag har finjusterat allt på hemsidan och lagt till en bild.
+ 
+## vad har jag lärt mig/vad var svårt 
+* Jag har lärt mig ettefetivare sätt att placera och de olika a´sakerna på hemsidan jämfört med vad jag tidtagare kunde.
+* De har varit en relativt lugn lektion annars utan några större hinder under vägen.
+
+## vad ska jag göra nästa gång 
+* jag ska försöka göra klart första sidan.  
+*jag ska lägga till en hamburge meny.
+ 
 # 2018-02-02
 
 ## Vad har jag gjort idag 
