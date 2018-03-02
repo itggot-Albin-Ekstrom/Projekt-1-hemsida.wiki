@@ -1,3 +1,14 @@
+# 2018-03-02
+
+## vad har jag gjort idag 
+*jag har för mesta delen försökt att få min bild att ligga på rätt plats på första sidan.
+
+## vad har jag lärt mig/vad var svårt.
+* De svåra var ju att få bilden att ligga på den platsen jag ville.
+
+## vad ska jag göra nästa gång 
+* jag ska göra klart hamburgare menyn 
+
 # 2018-09-02
 
 ## vad har jag gjort idag 
