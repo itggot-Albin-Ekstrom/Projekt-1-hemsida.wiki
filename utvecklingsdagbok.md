@@ -1,3 +1,14 @@
+# 2018-03-08
+
+## vad har jag gjort idag 
+* jag har fått javascrip att funka i hamburgemenyn samt lagt till en ny sida på min hemsida.
+
+## vad har jag lär mig/vad var svårt 
+* jag har lär mig implementera Javascript  i min hemsida men det var samtidigt det svåraste att gör men jag löste det till slut 
+
+## Vad ska jag göra nästa gång
+* inget projekts tiden är slut och jag har ingen mer tid att arbeta med projektet på 
+
 # 2018-03-02
 
 ## vad har jag gjort idag 
